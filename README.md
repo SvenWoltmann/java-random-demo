@@ -25,7 +25,7 @@ https://github.com/SvenWoltmann/java-random-demo/tree/main/src/main/java/eu/happ
 Seed example:
 https://github.com/SvenWoltmann/java-random-demo/tree/main/src/main/java/eu/happycoders/random/seed
 
-Finding duplicates in the pseudo-random number sequence:
+Finding duplicates in the pseudo-random number sequence, and showing that two consecutive `nextInt()` values determine the state:
 https://github.com/SvenWoltmann/java-random-demo/tree/main/src/main/java/eu/happycoders/random/sequence
 
 Measuring the performance of `Math.random()`, `Random` and `ThreadLocalRandom` with multiple threads:
